@@ -43,7 +43,7 @@ Past work      →  IoT security · Video restoration · Edge CV · Assistive te
 
 | Period | Role | Institution |
 |---|---|---|
-| Dec 2025 – Present | **Research Assistant** | Mohamed Bin Zayed University of AI (MBZUAI) |
+| Dec 2025 – Dec 2026 | **Research Assistant** | Mohamed Bin Zayed University of AI (MBZUAI) |
 | May 2025 – Sep 2025 | Research Intern | Indian Institute of Technology, Guwahati |
 | Jan 2024 – Aug 2024 | Research Intern | National University of Singapore |
 | Jun 2024 – Jul 2024 | Research Intern | Indian Institute of Technology, Dharwad |
